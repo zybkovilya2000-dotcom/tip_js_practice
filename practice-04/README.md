@@ -7,7 +7,7 @@
 Вариант: 3
 Значение варината: totalTask = 9, completedTasks =  9, dailyLimit =  3
 
-## Окружение
+## Окружение 
 ОС - Windows 10
 Node.js - v24.21.0
 nmp - 11.19.0
